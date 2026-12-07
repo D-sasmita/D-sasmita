@@ -45,7 +45,7 @@ A Kotlin-based Android app where you tap an emoji to pick your mood and get matc
 ### Achievements
 
 - Selected at IDEA 2025 (Marwadi University) for MoodMelody, and featured in the university magazine.
-- Participated in hackathons including Smart India Hackathon (SIH) and Hexagon [fill: results/years].
+- Participated in hackathons including Smart India Hackathon (SIH) and Hexagon 
 
 ### Technologies
 
@@ -62,7 +62,7 @@ A Kotlin-based Android app where you tap an emoji to pick your mood and get matc
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sasmita_Das-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sasmita-d-9b20aa293/)
 [![GitHub](https://img.shields.io/badge/GitHub-D--sasmita-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/D-sasmita)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7656C9?style=flat-square&logo=vercel&logoColor=white)](https://sasmita-portfolio-tau.vercel.app/)
-Email: [sasmita.das0302@gmail.com]
+[![Email](https://img.shields.io/badge/Email-sasmita.das0302%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sasmita.das0302@gmail.com)
 
 </div>
 
