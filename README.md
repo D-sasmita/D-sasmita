@@ -10,93 +10,62 @@
 
 <div align="center">
 
-Computer Engineering Student · Software Development · Data Engineering
+Computer Engineering Student · Machine Learning · Computer Vision · Android Development
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7656C9?style=flat-square&logo=vercel&logoColor=white)](https://sasmita-portfolio-tau.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sasmita-d-9b20aa293/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/D-sasmita)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/Sasmita_00/)
 
 </div>
 
-### <img src="https://raw.githubusercontent.com/umenzi/umenzi/main/wave.gif" width="28"/> A little about me
+### About me
 
-I enjoy working at the intersection of software, data, and intelligent systems. I like exploring how things work, experimenting with new technologies, and turning ideas into applications.
+I am a final-year B.Tech student at Marwadi University, Gujarat, India (graduating 2027). I build projects in machine learning, data, computer vision, and Android, and I am looking for opportunities in these areas.
 
-Currently pursuing Computer Engineering at Marwadi University, graduating in 2027.
+### Featured Projects
 
-### Research & Projects
+**[ContextIQ](https://github.com/D-sasmita/ContextIQ)**
+An AI research assistant built on Retrieval-Augmented Generation (RAG).
+Stack: [fill: LLM, embedding model, vector store, libraries]
 
-**ML-based Power Grid Load Forecasting using XGBoost**
+**[SiteGuard-AI](https://github.com/D-sasmita/SiteGuard-AI)**
+Helmet detection for construction-site safety using OpenCV.
+Stack: OpenCV, [fill: model/approach, libraries]
 
-IEEE research paper · Co-author
-
-[![Read Paper](https://img.shields.io/badge/IEEE_Xplore-Read_Paper-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/11232653)
-
-**Olympics Data Explorer**
-
-An interactive project exploring Olympic athletes, countries, sports, and historical records using Python, Pandas, Streamlit, and Plotly.
-
-[![Explore Project](https://img.shields.io/badge/Explore_Project-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/D-sasmita)
-
-**MoodMelody**
-
-A Kotlin-based Android application that connects your mood with curated YouTube music playlists.
+**[MoodMelody](https://github.com/D-sasmita/moodmelody-music-mood-tracker)**
+A Kotlin-based Android app where you tap an emoji to pick your mood and get matching YouTube playlists. Moods are saved locally with date and time.
+Stack: Kotlin, Android Studio, YouTube Data API, [fill: Room / SharedPreferences]
 
 [![Google Play](https://img.shields.io/badge/Google_Play-Get_App-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.marwadiuniversity.moodmelody)
-[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/D-sasmita/moodmelody-music-mood-tracker)
 
-### My Portfolio
+### Research and Other Work
+
+- **ML-based Power Grid Load Forecasting using XGBoost**: IEEE paper, co-author. [Read the paper](https://ieeexplore.ieee.org/document/11232653)
+- **[Olympics Data Explorer](https://github.com/D-sasmita)**: Interactive dashboard on Olympic athletes, countries, sports, and records. Python, Pandas, Streamlit, Plotly.
+
+### Achievements
+
+- Selected at IDEA 2025 (Marwadi University) for MoodMelody, and featured in the university magazine.
+- Participated in hackathons including Smart India Hackathon (SIH) and Hexagon [fill: results/years].
+
+### Technologies
 
 <div align="center">
 
-<a href="https://sasmita-portfolio-tau.vercel.app">
-  <img src="https://img.shields.io/badge/TAKE_A_LOOK_AT_MY_PORTFOLIO-7656C9?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit Portfolio"/>
-</a>
+<img src="https://skillicons.dev/icons?i=python,cpp,opencv,android,androidstudio,mysql,git&perline=10"/>
 
 </div>
 
-### Technologies I work with
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,spring,android,androidstudio,react,redux,tailwind,mysql,git&perline=10"/>
-
-<br/><br/>
-
-<img src="https://cdn.simpleicons.org/springsecurity/6DB33F" height="42" alt="Spring Security"/>
-&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/jsonwebtokens/000000" height="42" alt="JWT"/>
-&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/apachemaven/C71A36" height="42" alt="Maven"/>
-&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/pandas/150458" height="42" alt="Pandas"/>
-&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/numpy/013243" height="42" alt="NumPy"/>
-&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/plotly/3F4F75" height="42" alt="Plotly"/>
-&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="42" alt="Streamlit"/>
-&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/jupyter/F37626" height="42" alt="Jupyter"/>
-&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/langchain/1C3C3C" height="42" alt="LangChain"/>
-&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/googlegemini/8E75B2" height="42" alt="Gemini"/>
-
-</div>
-
-### Find me
+### Connect with me
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sasmita_Das-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sasmita-d-9b20aa293/)
 [![GitHub](https://img.shields.io/badge/GitHub-D--sasmita-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/D-sasmita)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Sasmita__00-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/Sasmita_00/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7656C9?style=flat-square&logo=vercel&logoColor=white)](https://sasmita-portfolio-tau.vercel.app/)
+Email: [fill]
 
 </div>
-
-### A little contribution goes a long way
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D-sasmita/D-sasmita/output/github-contribution-grid-snake-dark.svg"/>
