@@ -12,7 +12,7 @@
 
 Computer Engineering Student · Machine Learning · Computer Vision · Android Development
 
-[![Resume](https://drive.google.com/file/d/1JvVbuDWlCYrRupi-H4iWCfmHmOrBBzM-/view?usp=sharing)]
+[![Resume](https://img.shields.io/badge/Resume-View-2B2B2B?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1JvVbuDWlCYrRupi-H4iWCfmHmOrBBzM-/view?usp=sharing)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-7656C9?style=flat-square&logo=vercel&logoColor=white)](https://sasmita-portfolio-tau.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sasmita-d-9b20aa293/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/Sasmita_00/)
