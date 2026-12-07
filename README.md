@@ -26,15 +26,14 @@ I am a final-year B.Tech student at Marwadi University, Gujarat, India (graduati
 
 **[ContextIQ](https://github.com/D-sasmita/ContextIQ)**
 An AI research assistant built on Retrieval-Augmented Generation (RAG).
-Stack: [fill: LLM, embedding model, vector store, libraries]
+
 
 **[SiteGuard-AI](https://github.com/D-sasmita/SiteGuard-AI)**
 Helmet detection for construction-site safety using OpenCV.
-Stack: OpenCV, [fill: model/approach, libraries]
+
 
 **[MoodMelody](https://github.com/D-sasmita/moodmelody-music-mood-tracker)**
 A Kotlin-based Android app where you tap an emoji to pick your mood and get matching YouTube playlists. Moods are saved locally with date and time.
-Stack: Kotlin, Android Studio, YouTube Data API, [fill: Room / SharedPreferences]
 
 [![Google Play](https://img.shields.io/badge/Google_Play-Get_App-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.marwadiuniversity.moodmelody)
 
